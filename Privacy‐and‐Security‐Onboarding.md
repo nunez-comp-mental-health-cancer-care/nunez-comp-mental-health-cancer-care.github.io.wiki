@@ -22,7 +22,7 @@ By completing this onboarding, you will:
 |---------------------------------------------|----------------|----------|
 | Cybersecurity awareness (Amazon)            | ~15 minutes    | Yes      |
 | UBC Privacy & InfoSec Fundamentals 1 & 2    | ~40 minutes    | Yes      |
-| TCPS 2 CORE (Research Ethics)               | ~120 minutes   | Yes      |
+| TCPS 2 CORE (Research Ethics)               | ~180 minutes   | Yes      |
 | Canadian Privacy Law (FOIPPA + Federal)     | ~60 minutes    | Optional |
 
 ---
@@ -56,7 +56,7 @@ Covers common real-world risks such as phishing, weak passwords, insecure home n
 
 ### 3️⃣ Research Ethics (TCPS 2 CORE)
 **TCPS 2 CORE – Tri-Council Policy Statement: Ethical Conduct for Research Involving Humans**  
-⏱ ~120 minutes  
+⏱ ~180 minutes  
 🔗 https://tcps2core.ca/welcome
 
 **Why this is required:**  
