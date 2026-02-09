@@ -91,8 +91,7 @@ https://mytrainingbc.ca/FOIPPA/
 🔗 Course search page:  
 https://catalogue-app.csps-efpc.gc.ca/en?search=Access+to+Information+and+Privacy  
 
-👉 Look for the course titled:  
-**“Access to Information and Privacy Fundamentals – COR502”**
+> 👉 Look for the course titled: **“Access to Information and Privacy Fundamentals – COR502”**
 
 ---
 
