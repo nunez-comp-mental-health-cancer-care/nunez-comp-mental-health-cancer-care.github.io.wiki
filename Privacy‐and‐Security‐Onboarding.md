@@ -9,10 +9,10 @@ This short training ensures we meet our ethical, legal, and institutional obliga
 
 By completing this onboarding, you will:
 
-1. Learn core **privacy principles** relevant to Canadian research and public-sector contexts  
-2. Be aware of your responsibilities when handling **personal and sensitive data**  
-3. Understand basic **cybersecurity hygiene** for remote work  
-4. Meet baseline **research ethics requirements** (TCPS 2)
+1. Be aware of your responsibilities when handling **personal and sensitive data**  
+2. Understand basic **cybersecurity hygiene** for remote work  
+3. Meet baseline **research ethics requirements** (TCPS 2)
+4. Learn core **privacy principles** relevant to Canadian research and public-sector contexts  
 
 ---
 
