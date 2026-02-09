@@ -62,6 +62,8 @@ Covers common real-world risks such as phishing, weak passwords, insecure home n
 **Why this is required:**  
 This is the standard Canadian ethics training for anyone involved in research with human participants or human-related data. Completion is often required by ethics boards and institutions.
 
+> The TCPS 2 tutorial 'CORE' (Course in Research Ethics) is offered free of charge. Please register an account and contact [https://tcps2core.ca/contact-us](mailto:https://tcps2core.ca/contact-us) if you have any trouble accessing. 
+
 ---
 
 ## 🔁 Optional / Alternative Training (If You Do Not Have UBC Canvas Access)
