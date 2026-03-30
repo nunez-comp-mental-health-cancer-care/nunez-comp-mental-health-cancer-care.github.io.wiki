@@ -72,15 +72,15 @@ This is the standard Canadian ethics training for anyone involved in research wi
 
 If you **do not have access to UBC Canvas**, complete the following Canadian privacy law modules **instead of** the UBC Privacy & InfoSec training.
 
-### 🇨🇦 Canadian Privacy Law – FOIPPA & Federal Privacy Act
+### 🇨🇦 Canadian Privacy Law – FIPPA & Federal Privacy Act
 
-**1️⃣ FOIPPA (BC Public-Sector Privacy Law)**  
+**1️⃣ FIPPA (BC Public-Sector Privacy Law)**  
 ⏱ ~30 minutes  
 🔗 Main course:  
 https://mytrainingbc.ca/FOIPPA/
 
 **Core topics covered:**
-- What FOIPPA is and when it applies  
+- What FIPPA is and when it applies  
 - What counts as personal information in the public sector  
 - Collection, use, and disclosure of personal information  
 - Access to information requests  
@@ -88,12 +88,20 @@ https://mytrainingbc.ca/FOIPPA/
 
 ---
 
-**2️⃣ Federal Privacy Act & Access to Information Act (Canada School of Public Service)**  
-⏱ ~30 minutes  
+**2️⃣ Practical Privacy Guidance (BC Regulator – Selected Webinars)**  
+⏱ ~15 minutes  
 🔗 Course search page:  
-https://catalogue-app.csps-efpc.gc.ca/en?search=Access+to+Information+and+Privacy  
+https://www.oipc.bc.ca/privacyright/webinars/
 
-> 👉 Look for the course titled: **“Access to Information and Privacy Fundamentals – COR502”**
+Review the following selected webinars from the OIPC PrivacyRight series:
+- Webinar 1: Basic obligations (personal information fundamentals)
+- Webinar 3: Authority to collect, use, and disclose personal information
+- ONE of:
+  - Webinar 5: Security safeguards
+  - OR Webinar 8: Managing privacy breaches
+These provide practical examples of how privacy rules apply in real-world scenarios.
+
+⚠️ Do not attempt to complete the entire series — only the selected topics are required.
 
 ---
 
